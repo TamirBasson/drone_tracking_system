@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# Project data and run artifacts
+data/
+runs/
+*.mp4
+*.avi
+*.mkv
+*.mov
+
+# IDE / OS
+.idea/
+.DS_Store
+Thumbs.db
+
+.data/
+.OSTrack/
+.weights/
